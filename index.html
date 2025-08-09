@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قائمة مهامي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>📋 قائمة مهامي</h1>
+
+    <div class="input-area">
+        <input type="text" id="taskInput" placeholder="اكتب مهمتك هنا">
+        <input type="date" id="dueDateInput" />
+
+        <select id="priority">
+            <option value="high">🚨 عالية</option>
+            <option value="medium">⚠️ متوسطة</option>
+            <option value="low">✅ منخفضة</option>
+        </select>
+        <button id="addTaskBtn">إضافة</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="filters">
+  <button id="showAll">الكل</button>
+  <button id="showCompleted">المكتملة</button>
+  <button id="showPending">غير المكتملة</button>
+</div>
+
+  
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
